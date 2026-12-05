@@ -539,6 +539,14 @@ fresh.
       <td><img alt="Stars" height="28" src="https://img.shields.io/github/stars/rpg-sage-creative/rpg-sage?style=for-the-badge&label=stars" /></td>
       <td><img alt="Last commit" height="28" src="https://img.shields.io/github/last-commit/rpg-sage-creative/rpg-sage?style=for-the-badge&label=updated" /></td>
     </tr>
+    <tr>
+      <td>Deep Cut</td>
+      <td><a href="https://github.com/Eladriel777/MythKernel-AI-TRPG-Framework">Eladriel777/MythKernel-AI-TRPG-Framework</a></td>
+      <td>AI campaign engine</td>
+      <td>Experimental model-agnostic framework for persistent campaigns with event-sourced state, scoped character knowledge, locked dice, and deterministic validation.</td>
+      <td><img alt="Stars" height="28" src="https://img.shields.io/github/stars/Eladriel777/MythKernel-AI-TRPG-Framework?style=for-the-badge&label=stars" /></td>
+      <td><img alt="Last commit" height="28" src="https://img.shields.io/github/last-commit/Eladriel777/MythKernel-AI-TRPG-Framework?style=for-the-badge&label=updated" /></td>
+    </tr>
   </tbody>
 </table>
 
