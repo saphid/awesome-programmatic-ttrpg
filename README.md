@@ -533,6 +533,14 @@ fresh.
     </tr>
     <tr>
       <td>Deep Cut</td>
+      <td><a href="https://github.com/Eladriel777/MythKernel-Lite-AI-TRPG-Framework">Eladriel777/MythKernel-Lite-AI-TRPG-Framework</a></td>
+      <td>AI campaign engine</td>
+      <td>Lightweight sibling of MythKernel with accepted dialogue archives, persistent campaign state, locked dice, and fixed-revision session recovery.</td>
+      <td><img alt="Stars" height="28" src="https://img.shields.io/github/stars/Eladriel777/MythKernel-Lite-AI-TRPG-Framework?style=for-the-badge&label=stars" /></td>
+      <td><img alt="Last commit" height="28" src="https://img.shields.io/github/last-commit/Eladriel777/MythKernel-Lite-AI-TRPG-Framework?style=for-the-badge&label=updated" /></td>
+    </tr>
+    <tr>
+      <td>Deep Cut</td>
       <td><a href="https://github.com/rpg-sage-creative/rpg-sage">rpg-sage-creative/rpg-sage</a></td>
       <td>Discord bot</td>
       <td>Play-by-post Discord bot for TTRPG campaigns.</td>
